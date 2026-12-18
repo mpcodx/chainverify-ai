@@ -151,7 +151,7 @@ chainverify-ai/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/chainverify-ai.git
+git clone https://github.com/mpcodx/chainverify-ai.git
 cd chainverify-ai
 
 # 2. Configure environment variables
