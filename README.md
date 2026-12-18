@@ -325,4 +325,6 @@ Licensed under the [MIT License](LICENSE).
 
 ## 20. Author & Credits
 
-Maintained by the ChainVerify AI contributors (`<your-github-handle>`).
+Maintained by the ChainVerify AI contributors Manpreet Singh  https://github.com/mpcodx
+
+GitHub: https://github.com/mpcodx
