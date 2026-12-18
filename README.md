@@ -11,7 +11,7 @@
 
 ChainVerify AI is an enterprise SaaS platform for blockchain-anchored digital identity and document verification. It enables universities, educational institutions, employers, and government-authorized issuers to issue, manage, revoke, and publicly verify tamper-evident digital certificates using salted SHA-256 commitments and Ethereum smart contracts.
 
-**Repository:** `https://github.com/<your-username>/chainverify-ai` *(update with your published GitHub URL)*
+**Repository:** `https://github.com/mpcodx/chainverify-ai` *(update with your published GitHub URL)*
 
 ---
 
